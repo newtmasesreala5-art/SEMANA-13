@@ -1,0 +1,468 @@
+ @import url('https://fonts.googleapis.com/css2?family=Amarante&family=Cabin:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Amarante', cursive;
+}
+
+ body {
+    background-color: #161616;
+    overflow-x: hidden;
+ }
+
+/* Header Styles */
+ header {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+
+    header .logo {
+        color: #c9c9c9;
+        font-family: amarante, cursive;
+        font-size: 2.5cm;
+        font-weight: 700;
+        text-decoration: none;
+        text-shadow: 0 5px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    header .navbar {
+        display: flex;
+        gap: 60px;
+    }
+
+    header .navbar a {
+            position: relative;
+            display: flex;
+        }
+
+    header .navbar li {
+        list-style: none;
+        margin-left: 20px;
+    }
+
+    header .navbar li a {
+        text-decoration: none;
+        color: #ffffff;
+        font-weight: 600;
+        border-radius: 15%;
+        padding: 10px;
+        transition: 0.3s;
+    }
+
+    header .navbar li a:hover {
+        border: 2px solid #5f1310;
+    }
+
+    /* Seccion Inicio */
+
+    .inicio {
+        position: relative;
+        max-width: 500px;
+        height: 20vh;
+    }
+
+    .inicio .contenido {
+        position: relative;
+        right: -20%;
+        transform: translate(5%, 65%);
+        z-index: 1;
+    }
+
+    .inicio .contenido h1 {
+        color: #ffffff;
+        font-family: amarante, cursive;
+        font-size: 3cm;
+        font-weight: 850;
+        margin-bottom: 5px;
+        text-shadow: 0 5px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    .inicio .contenido p {
+        color: #fff;
+        line-height: 1.5;
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+
+    .inicio .contenido a {
+        color: #fff;
+        background-color: #9c1818;
+        text-decoration: none;
+        padding: 15px 30px;
+        border-radius: 20px;
+        text-transform: uppercase;
+        font-weight: 500;
+        transition: 0.1s;
+    }   
+
+    .inicio .contenido a:hover {
+        color: #6b1010;
+        background: transparent;
+        border: 2px solid #6b1010;
+    }
+
+    .bgColor {
+        position: absolute;
+        filter: blur(150px);
+        opacity: 0.5;
+    }
+
+    .inicio .bgColor:nth-child(1) {
+        background: #6b1010;
+        top: -150px;
+        left: -110px;
+        width: 500px;
+        height: 500px;
+        border-radius: 50%;
+    }
+
+    .inicio .bgColor:nth-child(2) {
+        background: #6b1010;
+        top: 300px;
+        right: -750px;
+        width: 400px;
+        height: 400px;
+        border-radius: 50%;
+    }
+
+    .img8x {
+        position: relative;
+        width: 100%;
+        height: 100%;    
+    }
+
+    .img8x img {
+       position: relative;
+        right: -870px;
+        top: 200px;
+        width: 400px;
+        animation: animate 10s linear infinite; 
+    }
+
+    @keyframes animate {
+        0% 100% {
+            transform: translateY(-30px);
+        }
+        50% {
+            transform: translateY(30px);
+        }
+    }
+
+    /* Seccion Categoria */
+    
+    .tituloCategorias {
+        position: relative;
+        width: 100%;
+        bottom: -500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .tituloCategorias h2 {
+        color: #e4e4e4;
+        font-family:  amarante, cursive;
+        font-size: 2.5cm;
+        font-weight: 800;
+        text-shadow: 0 5px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    .categorias .tienda {
+        position: relative;
+        top: -270;
+        width: 100%;
+        height: 55vh;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-column-gap: 100px;
+        justify-content: space-between;
+        margin-top: 300px;
+        padding: 160px;
+    }
+
+    .categorias .tienda .card {
+        position: relative;
+        width: 250px;
+        height: -250px;
+        margin: 5px;
+        border-radius: 10px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: 0.3s;
+    }
+
+    .categorias .tienda .card .contenidocard {
+       text-align: center;
+       color: #fff;
+       padding: 20px;
+       font-family: 'Amarante', cursive;
+    }
+
+    .categorias .tienda .card .imgpeluche {
+        width: 200px;
+        height: 200px;
+        transform: rotate(25deg);
+        padding: 10px;
+    }
+
+    .categorias .tienda .card .imgfantasmita {
+        width: 190px;
+        height: 190px;
+        padding: 10px;
+    }
+
+        .categorias .tienda .card .imgmuerte {
+        width: 200px;
+        height: 200px;
+    }
+
+    .categorias .tienda .card .contenidocard spam {
+        text-decoration: none;
+        font-size: 1.5em;
+        color: #661515;
+        font-weight: 800;
+    }
+
+    .categorias .tienda .card .contenidocard p {
+        color: #fff;
+        font-size: 600;
+    }
+
+    .categorias .tienda .card:hover {
+        background-color: rgb(173, 5, 5);
+        transform: translateY(-20px);
+        cursor: pointer;
+    }
+
+    .categorias .bgColor:nth-child(1) {
+        background: #6b1010;
+        top: 1000px;
+        left: -150px;
+        width: 450px;
+        height: 450px;
+        border-radius: 50%;
+    }
+
+    /* Seccion Vendidos */
+
+    .titulodonaciones {
+        position: relative;
+        width: 100%;
+        bottom: -500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .titulodonaciones h2 {
+        color: #e4e4e4;
+        font-family:  amarante, cursive;
+        font-size: 2.5cm;
+        font-weight: 800;
+        text-shadow: 0 5px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    .tituloVendidos {
+        position: relative;
+        bottom: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .tituloVendidos h2 {
+        color: #e4e4e4;
+        font-family: amarante, cursive;
+        font-size: 2.5cm;
+        font-weight: 800;
+        text-shadow: 0 5px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    .vendidos {
+        position: relative;
+        width: 100%;
+        height: 65vh;
+    }
+
+    .vendidos .tienda {
+        position: relative;
+        top: -270;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-column-gap: 100px;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 450px;
+        padding: 100px;
+    }
+
+    .vendidos .tienda .card {
+        position: relative;
+        width: 150px;
+        height: 320px;
+        backdrop-filter: blur(10px);
+        background-color: rgba(184, 2, 2, 0.4);
+        border: 1px solid rgba(248, 248, 248, 0.3);
+        box-shadow: 10px 12px 89px rgba(22, 22, 22, 1);
+        margin: 20px;
+        border-radius: 20px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .vendidos .tienda .card .contenidocard {
+        text-align: center;
+        color: #fff;
+        padding: auto;
+        font-family: amarante, cursive;
+    }
+
+    .vendidos .tienda .card .contenidocard spam {
+        font-size: 1.3em;
+        color: #4b0000;
+        font-weight: 800;
+    }
+
+    .vendidos .tienda .card .contenidocard p {
+        color: #fff;
+        font-weight: 500;
+        font-size: 1em;
+        margin: 5px 0 20px 0;
+    }
+
+    .vendidos .tienda .card .contenidocard a {
+        color: #fff;
+        background-color: #110101;
+        text-decoration: none;
+        padding: 10px;
+        margin-top: 10px    ;
+        border-radius: 20px;
+        text-transform: uppercase;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .vendidos .tienda .card .imgosito {
+        width: 170px;
+        height: 170px;
+        padding: 10px;
+        transition: 0.3s;
+    }
+
+    .vendidos .tienda .card .imgfantasma {
+        width: 170px;
+        height: 170px;
+        padding: 10px;
+        transition: 0.3s;
+    }
+
+    .vendidos .tienda .card .imgcuervo {
+        width: 170px;
+        height: 170px;
+        padding: 10px;
+        transition: 0.3s;
+    }
+
+    .vendidos .tienda .card:hover img {
+            transform: translateY(-10px);
+    }
+
+    .vendidos .tienda .card .contenidocard a:hover {
+        background: #6b1010;
+    }
+
+    .vendidos .bgColor {
+        background: #6b1010;
+        top: 50px;
+        right: -150px;
+        width: 450px;
+        height: 450px;
+        border-radius: 50%;
+    }
+
+    footer {
+        position: relative;
+        width: 100%;
+        height: 150vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 140px;
+    }
+
+    footer .logohazbinhotel {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer .logohazbinhotel .logo {
+        color: #c9c9c9;
+        font-size: 1cm;
+        font-weight: 700;
+        text-decoration: none;
+        text-shadow: 0 5px 5px rgba(0, 0, 0, 0.5);
+        padding-bottom: 10px;
+    }
+
+    footer .logohazbinhotel p {
+        color: #fff;
+        list-style: 1.2;
+        font-weight: 600;
+    }
+
+    footer .sobrenosotros {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    footer .sobrenosotros p {
+        color: #fff;
+        font-size: 17px;
+        font-weight: 800px;
+        padding-bottom: 10px;
+    }
+
+    footer .sobrenosotros a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: 0.3s;
+    }
+
+    footer .sobrenosotros a:hover {
+        color: #740c0c;
+    }
+
+    footer .redessociales a i {
+        margin-right: 5px;
+    }
+
+/* Copyright */
+    .copyright {
+        position: absolute;
+    }
+
+    .copyright p {
+        color: #fff;
+        font-size: 14px;
+        margin: 30px;
+        text-align: center;
+    }
